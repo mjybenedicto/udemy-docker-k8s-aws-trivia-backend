@@ -32,6 +32,8 @@ db.catch((err) => {
 
 ensureInitialData();
 
+app.get('/health', (req, res) => res.sendStatus(200));
+
 app.use("/api", apiRouter);
 
 app.listen(port, () => {
